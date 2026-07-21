@@ -119,7 +119,7 @@ function MobileDrawer() {
           <Divider />
 
           {/* Navigation */}
-          <List sx={{ flexGrow: 1 }}>
+          <List>
             {menuItems.map((item) => (
               <ListItemButton
                 key={item.text}
@@ -147,7 +147,7 @@ function MobileDrawer() {
               p: 2,
             }}
           >
-            <SearchBar />
+            <SearchBar closeDrawer={() => setOpen(false)} />
           </Box>
         </Box>
       </Drawer>
